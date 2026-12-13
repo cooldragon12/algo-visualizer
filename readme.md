@@ -1,38 +1,33 @@
-# Algo Visualizer
-Sorting Algorithm Visualization using PyGame
-## Description
+# Algorithm Visualizer
 
-## Getting Started
-### Dependencies
-* PyGame
+A browser-based React app for exploring sorting and searching algorithms.
 
-### Installing
-* just install
+## Requirements
+
+- Node.js 20 or newer
+- npm
+
+## Run locally
+
+```sh
+npm install
+npm run dev
 ```
-pip install pygame 
+
+Open the local URL printed by Vite.
+
+## Features
+
+- Bubble, insertion, and comb sort in ascending or descending order
+- Linear and binary search with a configurable target
+- Adjustable array size and animation speed
+- Step-by-step comparisons and swaps
+- Optional synthesized sorting tones with a mute toggle
+- Binary search automatically displays a sorted copy of the current values
+
+## Checks
+
+```sh
+npm test
+npm run build
 ```
-### Executing program
-* How to run the program
-* Step-by-step
-* Just execute at the console the main.py file
-```
-py main.py
-```
-## Help
-Any advise for common problems or issues.
-* Any suggestion how to make the generator work on a recursive loop.
-## Authors
-Contributors names and contact info
-Johndel Encabo 
-[@johndkalang](https://twitter.com/johndkalang)
-## Version History
-* 0.1
-* Various bug fixes and optimizations
-* See [commit change]() or See [release history]()
-* 0.1
-* Initial Release
-## License
-This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
-## Acknowledgments
-Inspiration, code snippets, etc.
-* [TechwithTim](https://github.com/techwithtim)
